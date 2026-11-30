@@ -3,6 +3,9 @@
        alt="Philix Logo"
        width="200">
 </p>
+
+
+
 # Lina
 ### Lina Is Not American (inspired on November 30, 2026; at 4.30 p.m)
 

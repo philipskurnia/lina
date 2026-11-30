@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/philix-logo.png"
+  <img src="assets/Philix logo.png"
        alt="Philix Logo"
        width="200">
 </p>
